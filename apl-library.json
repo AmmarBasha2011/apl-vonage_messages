@@ -1,0 +1,20 @@
+{
+  "name": "vonage_messages",
+  "package": "vonage-messages",
+  "version": "1.0.0",
+  "title": "مكتبة vonage_messages — مكتبة vonage_messages للغة APL للغة APL",
+  "description": "مكتبة vonage_messages للغة APL. كلمات عربية للغة APL تلف حزمة vonage_messages.",
+  "entry": "vonage_messages_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vonage-messages"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vonage_messages"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_messages"
+}
